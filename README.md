@@ -11,3 +11,4 @@
 
 Day 1 will initialize this directory as a Git repository. Later days will keep using the same history, so do not delete the `.git` directory.
 Day 2 goals
+Notes
