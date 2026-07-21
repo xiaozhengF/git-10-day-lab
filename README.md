@@ -1,6 +1,6 @@
 # Git 10-Day Lab
 
-这是 10 天 Git 课程共用的练习项目。
+这是 10 天 Git 课程共用的练习项目。Version from main
 
 ## Learning goals
 
