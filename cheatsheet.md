@@ -28,3 +28,8 @@
 - `git fetch origin`：获取远程更新，但不自动改当前分支。
 - `git pull --ff-only origin main`：只允许快进地同步远程 main。
 - `git push -u origin <branch>`：首次推送分支并建立跟踪关系。
+
+## 5. 安全提醒
+
+- 提交前同时检查 `git diff` 和 `git diff --staged`。
+- push 被拒绝时先 `git fetch` 并查看分叉，不直接强制推送。
